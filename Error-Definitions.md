@@ -7,7 +7,7 @@ Status Code |	Description |	Most Likely Cause |
 |401	    |Unauthorized	|Invalid/missing credentials |
 |402        |Payment Requires   |MyNextHire subscription expired|
 |404	    |Not Found	        |The resource doesn't exist |
-|417        |Expectation Failed |Expected action failed. Eg: API key not generated in MyNextHire|
+|417        |Expectation Failed |Expected action failed. Eg: API key/secret not generated in MyNextHire|
 |429	    |Too Many Requests	|Hit an API rate limit|
 |500        |Internal Server Error |Some error occurred on the server. Please contact MyNextHire with requestId|
 
