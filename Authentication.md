@@ -1,0 +1,1 @@
+APIGateway relies on `client-id` and `client-secret`(API Key) for authentication. User can found these details in Administrator Settings in MyNextHire. For more on this please use the in-app chat feature.
