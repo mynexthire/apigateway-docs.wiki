@@ -1,6 +1,6 @@
 To preserve the integrity and reliability of the platform, our APIs have the following rate limits.
 
-The guaranteed rate limit for common APIs is 15 requests/minute/api unless otherwise noted below.
+The rate limit for common APIs is 15 requests/minute/api unless otherwise noted below.
 
 ## Common APIs
 
