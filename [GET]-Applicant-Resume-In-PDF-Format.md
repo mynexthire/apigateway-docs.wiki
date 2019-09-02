@@ -17,7 +17,6 @@ Applicant CV Id
 }
 ```
 
-### Description:
 **b64FileContent:**
 ```
 PDF resume byte array encoded as Base64 String
