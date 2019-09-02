@@ -1,13 +1,19 @@
 ## APIGateway
+APIGateway allows clients to pull data in real-time from MyNextHire
 - **Version**: 1.0
 - **Host**: api.mynexthire.com
 - **Protocols**: `https`
 - **Accepts**: `application/json`
 - **Responds With:** `application/json`
 
-APIGateway allows clients to pull data in real-time from MyNextHire
+## Headers:
+```
+Content-Type:application/json
+client-id:0
+client-secret:**************************
+```
 
-### NOTES:
+## NOTES:
 
 - Maximum of 16 days data can be requested in a single request
 - Page size limit is of 300 items
