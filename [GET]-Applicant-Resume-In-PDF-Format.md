@@ -11,7 +11,8 @@ Applicant CV Id
 ## Response[Truncated for brevity]:
 ```json
 {
-  "b64FileContent": "JVBERi0xLjcNCiW1tbW1DQoxIDAgb2JqDQo8PC9UeXBlL0NhdGFsb2cvUGFnZX4+DQpzdGFydHhyZWYNCjI2NDAwNQ0KJSVFT0Y=",
+  "b64FileContent": "JVBERi0xLjcNCiW1tbW1DQoxIDAgb2JqDQo8PC9UeXBlL0NhdGFsb2cvUGFnZX4+DQpzdGFydHhyZWYNCj
+   I2NDAwNQ0KJSVFT0Y=",
   "fileName": "Rajesh_Resume.docx"
 }
 ```
