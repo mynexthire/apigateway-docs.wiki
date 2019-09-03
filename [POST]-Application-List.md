@@ -7,8 +7,8 @@ Get applications updated between fromDate and toDate
 ## Request Payload:
 ```json
 {
-  "fromDate": "2019-08-15T00:00:00.00+0000",
-  "toDate": "2019-08-31T23:59:59.00+0000",
+  "fromDate": "2019-08-15T00:00:00.000+0000",
+  "toDate": "2019-08-31T23:59:59.000+0000",
   "pageDetails": {
     "pageNumber": 1
   }
