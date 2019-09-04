@@ -8,7 +8,7 @@ Get applications updated between fromDate and toDate
 ```json
 {
   "fromDate": "2019-08-16T00:00:00.000+0000",
-  "toDate": "2019-08-31T23:59:59.000+0000",
+  "toDate": "2019-08-31T23:59:59.999+0000",
   "pageDetails": {
     "pageNumber": 1
   }
