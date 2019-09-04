@@ -1,5 +1,5 @@
 ## URL:
-Get applications updated between fromDate and toDate
+Get requisitions updated between fromDate and toDate
 ```
 /apigateway/requisition_list/get
 ```
