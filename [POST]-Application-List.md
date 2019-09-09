@@ -28,6 +28,7 @@ Get applications updated between fromDate and toDate
     "jdMatchPercent": 0,
     "associatedPositionId": 0,
     "applicationId": 41601,
+    "applicantId": 4567,
     "expectedCtc": 0,
     "currentCtc": 0,
     "noticePeriod": 0,
