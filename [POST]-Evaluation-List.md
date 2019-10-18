@@ -28,7 +28,18 @@ Get evaluations updated between fromDate and toDate
     "createdDate": "2019-07-03T05:45:19.000+0000",
     "updatedDate": "2019-08-21T06:56:16.000+0000",
     "type": "interview",
-    "statusId": 9003
+    "statusId": 9003,
+    "interviewLocation": "Mumbai",
+    "participants": [
+      {
+        "id": 2661,
+        "participantName": "Amol Babar",
+        "participantEmail": "Amol.Babar@mnh.com",
+        "recommendation": "Pending",
+        "createdDate": "2019-08-26T11:12:43.000+0000",
+        "updatedDate": "2019-08-26T11:15:36.000+0000"
+      }
+    ]
   },
   {
     "evaluationId": 2125,
@@ -41,7 +52,18 @@ Get evaluations updated between fromDate and toDate
     "createdDate": "2019-08-21T12:58:40.000+0000",
     "updatedDate": "2019-08-21T12:58:40.000+0000",
     "type": "interview",
-    "statusId": 9001
+    "statusId": 9001,
+    "interviewLocation": "Pune",
+    "participants": [
+      {
+        "id": 2661,
+        "participantName": "Amol Babar",
+        "participantEmail": "Amol.Babar@mnh.com",
+        "recommendation": "Pending",
+        "createdDate": "2019-08-26T11:12:43.000+0000",
+        "updatedDate": "2019-08-26T11:15:36.000+0000"
+      }
+    ]
   }
 ]
 ```
