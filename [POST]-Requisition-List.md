@@ -49,7 +49,8 @@ Get requisitions updated between fromDate and toDate
     "coordinatorEmpReferenceNo": null,
     "skillFamily": " Java",
     "jobboardDescription": "<h2> Java Architect JD: </h2>",
-    "scratchPad": "Notes about requisition"
+    "scratchPad": "Notes about requisition",
+    "requisitionAge": 317
   }
 ]
 ```
