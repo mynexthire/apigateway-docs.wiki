@@ -54,7 +54,8 @@ Get applications updated between fromDate and toDate
     "updatedDate": "2019-08-29T11:46:59.000+0000",
     "lastStatusChangeDate": "2019-08-29T11:46:57.000+0000",
     "sourceName": "AMCAT",
-    "sourceCategory": "amcat"
+    "sourceCategory": "amcat",
+    "joiningDate": "2019-09-18T00:00:00.000+0000"
   }
 ]
 ```
