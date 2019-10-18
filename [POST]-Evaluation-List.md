@@ -35,7 +35,7 @@ Get evaluations updated between fromDate and toDate
         "id": 2661,
         "participantName": "Amol Babar",
         "participantEmail": "Amol.Babar@mnh.com",
-        "recommendation": "Pending",
+        "recommendation": "Cancelled",
         "createdDate": "2019-08-26T11:12:43.000+0000",
         "updatedDate": "2019-08-26T11:15:36.000+0000"
       }
