@@ -14,3 +14,4 @@
 + [Master Data: Status List](https://github.com/mynexthire/apigateway-docs/wiki/%5BGET%5D-Master-Data:-Status-List)
 + [Requisition List](https://github.com/mynexthire/apigateway-docs/wiki/%5BPOST%5D-Requisition-List)
 + [Position List](https://github.com/mynexthire/apigateway-docs/wiki/%5BPOST%5D-Position-List)
++ [Update Requisition Custom Fields](https://github.com/mynexthire/apigateway-docs/wiki/%5BPOST%5D-Update-Requisition-Custom-Fields)
