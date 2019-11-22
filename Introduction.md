@@ -1,5 +1,5 @@
 ## APIGateway
-APIGateway allows clients to pull data in real-time from MyNextHire
+APIGateway allows clients to pull/push data in real-time from/to MyNextHire
 - **Version**: 1.0
 - **Host**: api.mynexthire.com
 - **Protocols**: `https`
