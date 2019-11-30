@@ -16,5 +16,5 @@
 + [Position List](https://github.com/mynexthire/apigateway-docs/wiki/%5BPOST%5D-Position-List)
 + [Update Requisition Custom Fields](https://github.com/mynexthire/apigateway-docs/wiki/%5BPOST%5D-Update-Requisition-Custom-Fields)
 + [Skills - List](https://github.com/mynexthire/apigateway-docs/wiki/%5BGET%5D-Master-Data:-Skill-List)
-+ [Skills - Add/Update](https://github.com/mynexthire/apigateway-docs/wiki/%5BPOST%5D-Add-Update-Skills)
++ [Skills - Add/Update](https://github.com/mynexthire/apigateway-docs/wiki/%5BPOST%5D-Skill:-Add-Update)
 
