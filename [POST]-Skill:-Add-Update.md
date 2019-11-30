@@ -16,3 +16,9 @@ Skills - Add/Update
 ```
 true/false
 ```
+
+## Mandatory Fields:
+```
+skillName
+skillDesc
+```
