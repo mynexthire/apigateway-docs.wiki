@@ -17,4 +17,10 @@
 + [Update Requisition Custom Fields](https://github.com/mynexthire/apigateway-docs/wiki/%5BPOST%5D-Update-Requisition-Custom-Fields)
 + [Skills - List](https://github.com/mynexthire/apigateway-docs/wiki/%5BGET%5D-Master-Data:-Skill-List)
 + [Skills - Add/Update](https://github.com/mynexthire/apigateway-docs/wiki/%5BPOST%5D-Skill:-Add-Update)
++ [Skills - Enable/Disable](https://github.com/mynexthire/apigateway-docs/wiki/%5BPOST%5D-Skills:-Enable-Disable)
++ [Role Library- Create/Update](https://github.com/mynexthire/apigateway-docs/wiki/%5BPOST%5D-Role-Library:-Create-Update)
++ [Role Library- Enable/Disable](https://github.com/mynexthire/apigateway-docs/wiki/%5BGET%5D-Role-Library:-Enable-Disable)
++ [Role Library - List](https://github.com/mynexthire/apigateway-docs/wiki/%5BGET%5D-Role-Library:-List)
++ [Office Location - Create](https://github.com/mynexthire/apigateway-docs/wiki/%5BPOST%5D-Office-Location:-Create)
++ [Office Location - Update](https://github.com/mynexthire/apigateway-docs/wiki/%5BPOST%5D-Office-Location:-Update)
 
