@@ -1,5 +1,5 @@
 ## URL:
-Add/Update Skills
+Skills - Add/Update 
 ```
 /apigateway/skill/upsert
 ```
