@@ -11,7 +11,7 @@
   "lastName": "Raut",
   "locationRefNo": "IN_HYD_001",
   "joiningDate": "1995-10-29",
-  "hiringManager": false
+  "hiringManager": true
 }
 ```
 
