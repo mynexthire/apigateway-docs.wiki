@@ -11,8 +11,6 @@
   "lastName": "Raut",
   "locationRefNo": "IN_HYD_001",
   "joiningDate": "1995-10-29",
-  "buRefNo": "BU_REF_393",
-  "currEmailAddr": "rahul.raut7400@gmail.com",
   "hiringManager": false
 }
 ```
