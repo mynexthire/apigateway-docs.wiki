@@ -1,4 +1,3 @@
-_Create Office Location_
 ## URL:
 ```
 /apigateway/office_location/create
