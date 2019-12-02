@@ -1,4 +1,3 @@
-_Update Office Location_
 ## URL:
 ```
 /apigateway/office_location/update
@@ -7,7 +6,6 @@ _Update Office Location_
 ## Request Payload:
 ```json
 {
-  "locationId": 209,
   "address": "Menlo Park, CA, United States",
   "office": "FacebookHQ",
   "enabled": true,
@@ -29,7 +27,6 @@ true/false
 
 ## Mandatory Fields:
 ```
-locationId
 address
 locationRefNo: employer location reference
 office
