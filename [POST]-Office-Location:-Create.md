@@ -3,7 +3,7 @@
 /apigateway/office_location/create
 ```
 
-## Request Payload:
+## Request Payload[All Fields Are Mandatory]:
 ```json
 {
   "address": "Menlo Park, CA 94025, United States",
@@ -16,11 +16,4 @@
 ## Response[Id]:
 ```
 9
-```
-
-## Mandatory Fields:
-```
-locationRefNo: employer location reference
-office
-address
 ```
