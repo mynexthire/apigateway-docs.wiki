@@ -1,5 +1,5 @@
 ## URL:
-Skills - Add/Update 
+_**Allowed characters in skillDesc:** Alphabets, numbers, comma, period, &, +, #, - and space_
 ```
 /apigateway/skill/upsert
 ```
