@@ -24,4 +24,8 @@
 + [Role Library - List](https://github.com/mynexthire/apigateway-docs/wiki/%5BGET%5D-Role-Library:-List)
 + [Office Location - Create](https://github.com/mynexthire/apigateway-docs/wiki/%5BPOST%5D-Office-Location:-Create)
 + [Office Location - Update](https://github.com/mynexthire/apigateway-docs/wiki/%5BPOST%5D-Office-Location:-Update)
-
++ [Employee - Create](https://github.com/mynexthire/apigateway-docs/wiki/%5BPOST%5D-Employee:-Create)
++ [Employee - Update](https://github.com/mynexthire/apigateway-docs/wiki/%5BPOST%5D-Employee:-Update)
++ [Employee - Separate](https://github.com/mynexthire/apigateway-docs/wiki/%5BPOST%5D-Employee:-Separate)
++ [Business Unit- Create](https://github.com/mynexthire/apigateway-docs/wiki/%5BPOST%5D-Business-Unit:-Create)
++ [Business Unit- Update](https://github.com/mynexthire/apigateway-docs/wiki/%5BPOST%5D-Business-Unit:-Update)
