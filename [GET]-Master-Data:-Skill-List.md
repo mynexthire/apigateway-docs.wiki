@@ -21,7 +21,7 @@ Get Skill Details
         "skillDesc": "SAP ABAP Webdynpro",
         "version": 1,
         "updatedDate": "2017-07-28T11:11:57.000+0000",
-        "enabled": false
+        "enabled": true
     },
     {
         "skillId": 228,
@@ -29,7 +29,7 @@ Get Skill Details
         "skillDesc": "SAP ABAP Workflow",
         "version": 1,
         "updatedDate": "2017-07-28T11:11:57.000+0000",
-        "enabled": false
+        "enabled": true
     },
     {
         "skillId": 227,
