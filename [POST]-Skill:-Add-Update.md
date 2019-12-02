@@ -19,6 +19,5 @@ true/false
 
 ## Mandatory Fields:
 ```
-skillName
-skillDesc
+All Fields Are Mandatory
 ```
