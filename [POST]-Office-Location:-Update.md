@@ -3,7 +3,7 @@
 /apigateway/office_location/update
 ```
 
-## Request Payload:
+## Request Payload[All Fields Are Mandatory]:
 ```json
 {
   "address": "Menlo Park, CA, United States",
@@ -16,11 +16,4 @@
 ## Response[boolean]:
 ```
 true/false
-```
-
-## Mandatory Fields:
-```
-locationRefNo: employer location reference
-office
-address
 ```
