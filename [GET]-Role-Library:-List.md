@@ -1,5 +1,3 @@
-_Role Library List_
-
 ## URL:
 ```
 /apigateway/role_library/list
@@ -10,6 +8,7 @@ _Role Library List_
 [
   {
     "id": 22,
+    "refNo": "IN_PUN_UX_004",
     "crStreamId": 2,
     "jlId": 5,
     "jobCode": "UI/UX DEVELOPER",
@@ -29,6 +28,7 @@ _Role Library List_
   },
   {
     "id": 37,
+    "refNo": "IN_PUN_CD_001",
     "crStreamId": 1,
     "jlId": 7,
     "jobCode": "CloudDeveloper",
