@@ -12,10 +12,6 @@
   "receptionEmail": "admin@fb.com",
   "receptionContactPerson": "David",
   "receptionPhone": "54574485",
-  "locationGroupList": [
-    "US",
-    "onsite"
-  ],
   "locationRefNo": "US_CA_04545"
 }
 ```
@@ -27,7 +23,7 @@ true/false
 
 ## Mandatory Fields:
 ```
-address
 locationRefNo: employer location reference
 office
+address
 ```
