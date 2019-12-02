@@ -27,7 +27,6 @@
 
 ## Mandatory Fields:
 ```
-locationId
 address
 locationRefNo: employer location reference
 office
