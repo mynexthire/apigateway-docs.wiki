@@ -1,6 +1,6 @@
 ## URL:
 ```
-apigateway/employee/separate
+/apigateway/employee/separate
 ```
 
 ## Request Payload:
