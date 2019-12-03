@@ -1,7 +1,7 @@
 ## URL:
 Skills: Enable/Disable
 ```
-apigateway/skill/enable
+/apigateway/skill/enable
 ```
 
 ## Request Payload:
