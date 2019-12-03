@@ -1,6 +1,6 @@
 ## URL:
 ```
-apigateway/business_unit/create
+/apigateway/business_unit/create
 ```
 
 ## Request Payload:
