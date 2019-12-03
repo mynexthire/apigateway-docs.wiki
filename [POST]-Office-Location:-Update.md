@@ -6,10 +6,10 @@
 ## Request Payload[All Fields Are Mandatory]:
 ```json
 {
-  "address": "Menlo Park, CA, United States",
-  "office": "FacebookHQ",
+  "address": "1600 Amphitheatre Pkwy, Mountain View, CA, United States ",
+  "office": "GoogleHQ",
   "enabled": true,
-  "locationRefNo": "US_CA_04545"
+  "locationRefNo": "US_CA_099"
 }
 ```
 
