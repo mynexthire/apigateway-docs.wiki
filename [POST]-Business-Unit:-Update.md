@@ -1,6 +1,6 @@
 ## URL:
 ```
-apigateway/business_unit/update
+/apigateway/business_unit/update
 ```
 
 ## Request Payload:
