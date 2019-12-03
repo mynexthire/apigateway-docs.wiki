@@ -1,7 +1,7 @@
 ## URL:
 _Disable action deletes role library provided that it is not associated with any requisition._
 ```
-apigateway/role_library/enable/{refNo}/{enabled}
+/apigateway/role_library/enable/{refNo}/{enabled}
 ```
 
 ## Sample Requests:
