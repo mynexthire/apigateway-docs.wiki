@@ -1,6 +1,6 @@
 ## URL:
 ```
-apigateway/role_library/update
+/apigateway/role_library/update
 ```
 
 ## Request Payload:
