@@ -1,6 +1,6 @@
 ## URL:
 ```
-apigateway/role_library/create
+/apigateway/role_library/create
 ```
 
 ## Request Payload:
