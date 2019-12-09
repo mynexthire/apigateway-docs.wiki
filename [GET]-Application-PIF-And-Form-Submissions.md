@@ -13,7 +13,7 @@ e.g. /apigateway/application_pif_and_form_submissions/get/57104
     "personal": {
       "firstName": "Manish",
       "lastName": "Gupta",
-      "dob": "1970-01-01",
+      "dob": "1993-01-01",
       "gender": "M",
       "maritalStatus": "Married",
       "nationality": "India",
