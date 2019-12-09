@@ -6,6 +6,18 @@ Application PIF And Form Submissions
 e.g. /apigateway/application_pif_and_form_submissions/get/57104
 ```
 
+## Other Details:
+**NOTE:** <br>
+_Applicant form submissions response JSON doesn't include documents. Documents will be served through separate API_
+<br><br>
+**pifDetails:** <br> 
+Applicant PIF Details 
+<br><br>
+**applicantCustomFormsResponses:** <br> 
+Actual form(s) response submissions by applicant. Questions and answers are represented in a format: FormId_SectionId_QuestionId. Eg: 9_2_1_question. Here 9 is FormId, 2 is SectionId and 1 is QuestionId
+<br><br>
+**customFormsDetails:** <br>
+This represents form fields details by section like SectionId, SectionName, QuestionId, QueText, AnswerType, mandatory etc
 ## Response:
 ```json
 {
