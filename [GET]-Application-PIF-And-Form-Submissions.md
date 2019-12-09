@@ -146,7 +146,6 @@ This represents form fields details by section like SectionId, SectionName, Ques
     ]
   },
   "pifMetadata": {
-    "07_employment_custom": [],
     "01_personal": [
       {
         "colName": "firstName",
