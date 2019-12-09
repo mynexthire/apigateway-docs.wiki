@@ -17,7 +17,7 @@ Applicant PIF Details
 Actual form(s) response submissions by applicant. Questions and answers are represented in a format: FormId_SectionId_QuestionId. Eg: 9_2_1_question. Here 9 is FormId, 2 is SectionId and 1 is QuestionId
 <br><br>
 **customFormsDetails:** <br>
-This represents form fields details by section like SectionId, SectionName, QuestionId, QueText, AnswerType, mandatory etc
+This represents form fields details by section like SectionId, SectionName, QuestionId, QueText, AnswerType, mandatory etc. Response form is in key-value format. Key: FormId, Value: FormDetails
 ## Response:
 ```json
 {
