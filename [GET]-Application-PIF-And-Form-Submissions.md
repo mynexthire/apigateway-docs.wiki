@@ -13,10 +13,13 @@ _Applicant form submissions response JSON doesn't include documents. Documents w
 **pifDetails:** <br> 
 Applicant PIF Details 
 <br><br>
+**pifMetadata:** <br>
+This represents metadata of pifDetails.
+<br><br>
 **applicantCustomFormsResponses:** <br> 
 Actual form(s) response submissions by applicant. Questions and answers are represented in a format: FormId_SectionId_QuestionId. Eg: 9_2_1_question. Here 9 is FormId, 2 is SectionId and 1 is QuestionId
 <br><br>
-**customFormsDetails:** <br>
+**customFormsMetadata:** <br>
 This represents form fields details by section like SectionId, SectionName, QuestionId, QueText, AnswerType, mandatory etc. Response form is in key-value format. Key: FormId, Value: FormDetails
 ## Response:
 ```json
@@ -142,6 +145,269 @@ This represents form fields details by section like SectionId, SectionName, Ques
       }
     ]
   },
+  "pifMetadata": {
+    "07_employment_custom": [],
+    "01_personal": [
+      {
+        "colName": "firstName",
+        "visible": true,
+        "mandatory": false,
+        "colDisplayName": "First Name",
+        "restrictedTo": []
+      },
+      {
+        "colName": "lastName",
+        "visible": true,
+        "mandatory": false,
+        "colDisplayName": "Last Name",
+        "restrictedTo": []
+      },
+      {
+        "colName": "dob",
+        "visible": true,
+        "mandatory": false,
+        "colDisplayName": "Date Of Birth",
+        "restrictedTo": []
+      },
+      {
+        "colName": "gender",
+        "visible": true,
+        "mandatory": false,
+        "colDisplayName": "Gender",
+        "restrictedTo": []
+      },
+      {
+        "colName": "maritalStatus",
+        "visible": true,
+        "mandatory": false,
+        "colDisplayName": "Marital Status",
+        "restrictedTo": []
+      },
+      {
+        "colName": "nationality",
+        "visible": true,
+        "mandatory": false,
+        "colDisplayName": "Nationality",
+        "restrictedTo": []
+      },
+      {
+        "colName": "bloodGroup",
+        "visible": true,
+        "mandatory": false,
+        "colDisplayName": "Boold Group",
+        "restrictedTo": []
+      }
+    ],
+    "06_education_custom": [
+      {
+        "colName": "dfsdsd",
+        "colDisplayName": "dfsdsd",
+        "visible": true,
+        "mandatory": true
+      }
+    ],
+    "04_family": [
+      {
+        "colName": "relation",
+        "visible": true,
+        "mandatory": false,
+        "colDisplayName": "Relation",
+        "restrictedTo": []
+      },
+      {
+        "colName": "name",
+        "visible": true,
+        "mandatory": false,
+        "colDisplayName": "Name",
+        "restrictedTo": []
+      },
+      {
+        "colName": "dob",
+        "visible": true,
+        "mandatory": false,
+        "colDisplayName": "Date Of Birth",
+        "restrictedTo": []
+      },
+      {
+        "colName": "occupation",
+        "visible": true,
+        "mandatory": false,
+        "colDisplayName": "Occupation",
+        "restrictedTo": []
+      }
+    ],
+    "07_employment": [
+      {
+        "colName": "company",
+        "visible": true,
+        "mandatory": false,
+        "colDisplayName": "Company Name",
+        "restrictedTo": []
+      },
+      {
+        "colName": "fromDate",
+        "visible": true,
+        "mandatory": false,
+        "colDisplayName": "Employment Start Date",
+        "restrictedTo": []
+      },
+      {
+        "colName": "toDate",
+        "visible": true,
+        "mandatory": false,
+        "colDisplayName": "Employment End Date",
+        "restrictedTo": []
+      },
+      {
+        "colName": "designation",
+        "visible": true,
+        "mandatory": false,
+        "colDisplayName": "Designation",
+        "restrictedTo": []
+      },
+      {
+        "colName": "currentEmployer",
+        "visible": true,
+        "mandatory": false,
+        "colDisplayName": "Current Employer",
+        "restrictedTo": []
+      }
+    ],
+    "06_education": [
+      {
+        "colName": "degree",
+        "visible": true,
+        "mandatory": false,
+        "colDisplayName": "Degree Name",
+        "restrictedTo": []
+      },
+      {
+        "colName": "year",
+        "visible": true,
+        "mandatory": false,
+        "colDisplayName": "Year Of Passing",
+        "restrictedTo": []
+      },
+      {
+        "colName": "marks",
+        "visible": true,
+        "mandatory": false,
+        "colDisplayName": "Marks",
+        "restrictedTo": []
+      },
+      {
+        "colName": "institute",
+        "visible": true,
+        "mandatory": false,
+        "colDisplayName": "Institute",
+        "restrictedTo": []
+      }
+    ],
+    "02_contact": [
+      {
+        "colName": "currentAddress",
+        "visible": true,
+        "mandatory": false,
+        "colDisplayName": "Current Address",
+        "restrictedTo": []
+      },
+      {
+        "colName": "permanentAddress",
+        "visible": true,
+        "mandatory": false,
+        "colDisplayName": "Permanent Address",
+        "restrictedTo": []
+      },
+      {
+        "colName": "email1",
+        "visible": true,
+        "mandatory": false,
+        "colDisplayName": "Email1",
+        "restrictedTo": []
+      },
+      {
+        "colName": "email2",
+        "visible": true,
+        "mandatory": false,
+        "colDisplayName": "Email2",
+        "restrictedTo": []
+      },
+      {
+        "colName": "phone1",
+        "visible": true,
+        "mandatory": false,
+        "colDisplayName": "Phone1",
+        "restrictedTo": []
+      },
+      {
+        "colName": "phone2",
+        "visible": true,
+        "mandatory": false,
+        "colDisplayName": "Phone2",
+        "restrictedTo": []
+      }
+    ],
+    "05_identity": [
+      {
+        "colName": "pan_card",
+        "visible": true,
+        "mandatory": false,
+        "colDisplayName": "Pan Card Number",
+        "restrictedTo": []
+      },
+      {
+        "colName": "passport",
+        "visible": true,
+        "mandatory": false,
+        "colDisplayName": "Passport Number",
+        "restrictedTo": []
+      },
+      {
+        "colName": "driving_license",
+        "visible": true,
+        "mandatory": false,
+        "colDisplayName": "Driving License Number",
+        "restrictedTo": []
+      }
+    ],
+    "03_emergency": [
+      {
+        "colName": "relation",
+        "visible": true,
+        "mandatory": false,
+        "colDisplayName": "Relation",
+        "restrictedTo": []
+      },
+      {
+        "colName": "name",
+        "visible": true,
+        "mandatory": false,
+        "colDisplayName": "Name",
+        "restrictedTo": []
+      },
+      {
+        "colName": "contact",
+        "visible": true,
+        "mandatory": true,
+        "colDisplayName": "Contact",
+        "restrictedTo": []
+      },
+      {
+        "colName": "email",
+        "visible": true,
+        "mandatory": true,
+        "colDisplayName": "Email",
+        "restrictedTo": []
+      },
+      {
+        "colName": "address",
+        "visible": true,
+        "mandatory": false,
+        "colDisplayName": "Address",
+        "restrictedTo": []
+      }
+    ]
+  },
   "applicantCustomFormsResponses": {
     "9_1_1_question": "Was the process very complicated?",
     "9_1_1_answer": "Yes",
@@ -154,7 +420,7 @@ This represents form fields details by section like SectionId, SectionName, Ques
     "9_3_1_question": "qwe",
     "9_3_1_answer": "Yes"
   },
-  "customFormsDetails": {
+  "customFormsMetadata": {
     "9": {
       "sections": [
         {
@@ -173,7 +439,7 @@ This represents form fields details by section like SectionId, SectionName, Ques
             },
             {
               "id": "2",
-              "queText": "Upload any other document that you think will support your feedback",
+              "queText": "Scenario to support your feedback",
               "answerType": "file",
               "mandatory": false,
               "answerOptions": []
@@ -193,7 +459,7 @@ This represents form fields details by section like SectionId, SectionName, Ques
             },
             {
               "id": "2",
-              "queText": "Upload any other documents to support your feedback",
+              "queText": "Scenario support your feedback",
               "answerType": "paragraph",
               "mandatory": false,
               "answerOptions": []
