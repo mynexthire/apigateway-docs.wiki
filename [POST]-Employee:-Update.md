@@ -11,6 +11,7 @@
   "lastName": "Raut",
   "locationRefNo": "IN_HYD_001",
   "joiningDate": "1995-10-29",
+  "buRefNo": "BU_IN_PUN_446",
   "hiringManager": true
 }
 ```
@@ -22,5 +23,5 @@ true/false
 
 ## Mandatory Fields:
 ```
-All Fields Are Mandatory
+All Fields Are Mandatory Except buRefNo
 ```
