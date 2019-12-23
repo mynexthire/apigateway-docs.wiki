@@ -2,7 +2,7 @@
 Get applications metadata list updated between fromDate and toDate.
 The additional criteria: Applicant needs to be in Offered/Joined stage OR applicant is Rejected from Offered/Joined stage
 
-**NOTE: Maximum of 7 days can be requested**
+**NOTE: Maximum of 7 days can be requested at a time. Page Size: 300 items**
 
 ## URL:
 ```
