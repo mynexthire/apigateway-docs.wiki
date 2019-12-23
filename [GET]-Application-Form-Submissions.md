@@ -1,18 +1,16 @@
 ## URL:
-Application PIF And Form Submissions
+Application Form Submissions
 ```
-/apigateway/application_pif_and_form_submissions/get/{mnhApplicationId}
+/apigateway/application_form_submissions/get/{mnhApplicationId}
 
-e.g. /apigateway/application_pif_and_form_submissions/get/57104
+e.g. /apigateway/application_form_submissions/get/57104
 ```
 
 ## Other Details:
 **NOTE:** <br>
 _Applicant form submissions response JSON doesn't include documents. Documents will be served through separate API_
 <br><br>
-**pifDetails:** <br> 
-Applicant PIF Details 
-<br><br>
+
 **applicantCustomFormsResponses:** <br> 
 Actual form(s) response submissions by applicant. Questions and answers are represented in a format: FormId_SectionId_QuestionId. Eg: 9_2_1_question. Here 9 is FormId, 2 is SectionId and 1 is QuestionId
 <br><br>
@@ -21,127 +19,6 @@ This represents form fields details by section like SectionId, SectionName, Ques
 ## Response:
 ```json
 {
-  "pifDetails": {
-    "personal": {
-      "firstName": "Manish",
-      "lastName": "Gupta",
-      "dob": "1993-01-01",
-      "gender": "M",
-      "maritalStatus": "Married",
-      "nationality": "India",
-      "bloodGroup": "A+"
-    },
-    "family": [
-      {
-        "relation": "Mother",
-        "name": "Revati",
-        "dob": "1990-09-03",
-        "occupation": "Teacher"
-      },
-      {
-        "relation": "Father",
-        "name": "Rajesh",
-        "dob": "1985-01-04",
-        "occupation": "Accountant"
-      }
-    ],
-    "emergency": [
-      {
-        "relation": "Uncle",
-        "name": "Shahaji",
-        "contact": "662525255",
-        "email": "ab@mnh.com",
-        "address": "Pune"
-      },
-      {
-        "relation": "Brother",
-        "name": "Swapnil",
-        "contact": "662525255",
-        "email": "ab@mnh.com",
-        "address": "Kolhapur"
-      }
-    ],
-    "contact": {
-      "currentAddress": "A 01 Panchsheel Society Sec 2 Airoli",
-      "permanentAddress": "A 01 Panchsheel Society Sec 2 Airoli",
-      "email1": "guptman19@mnh.com",
-      "email2": null,
-      "phone1": "+919800000011",
-      "phone2": ""
-    },
-    "identity": {
-      "pan_card": {
-        "id": "ADSJK4568K",
-        "valid_until": "2019-12-04T12:02:01.604Z"
-      },
-      "passport": {
-        "id": "F5441445",
-        "valid_until": "2020-10-31T00:00:00.000Z"
-      },
-      "driving_license": {
-        "id": "55515141",
-        "valid_until": "2020-08-30T00:00:00.000Z"
-      }
-    },
-    "education": [
-      {
-        "degree": "B.E. (Electronics and Communications)",
-        "institute": "Karnataka University, Dharwad",
-        "marks": 0,
-        "year": 1995
-      },
-      {
-        "degree": "Oracle Developer; PL/SQL, Forms; Reports Certificate Course",
-        "institute": "SQL Star International Ltd.",
-        "marks": 0,
-        "year": 2000
-      }
-    ],
-    "employment": [
-      {
-        "company": "ICICI-Lombard GIC Ltd.",
-        "fromDate": "2005-05-01T00:00:00.000Z",
-        "toDate": "2007-03-31T00:00:00.000Z",
-        "designation": "Techno Functional",
-        "currentEmployer": false
-      },
-      {
-        "company": "BNP Paribas Bank",
-        "fromDate": "2007-08-01T00:00:00.000Z",
-        "toDate": "2009-06-30T00:00:00.000Z",
-        "designation": "Project Manager",
-        "currentEmployer": false
-      },
-      {
-        "company": "HDFC",
-        "fromDate": "2008-05-01T00:00:00.000Z",
-        "toDate": "2008-09-30T00:00:00.000Z",
-        "designation": "Project Manager",
-        "currentEmployer": false
-      },
-      {
-        "company": "Axis Bank",
-        "fromDate": "2009-03-01T00:00:00.000Z",
-        "toDate": "2009-06-30T00:00:00.000Z",
-        "designation": "Project Manager",
-        "currentEmployer": false
-      },
-      {
-        "company": "Indian Railways, Delhi Division",
-        "fromDate": "2003-06-01T00:00:00.000Z",
-        "toDate": "2004-11-01T00:00:00.000Z",
-        "designation": "",
-        "currentEmployer": false
-      },
-      {
-        "company": "Marriott and other Hotels",
-        "fromDate": "2017-01-01T00:00:00.000Z",
-        "toDate": "2017-08-31T00:00:00.000Z",
-        "designation": "Technical Lead",
-        "currentEmployer": false
-      }
-    ]
-  },
   "applicantCustomFormsResponses": {
     "9_1_1_question": "Was the process very complicated?",
     "9_1_1_answer": "Yes",
@@ -234,7 +111,7 @@ This represents form fields details by section like SectionId, SectionName, Ques
               "answerType": "attachment",
               "mandatory": false,
               "answerOptions": [
-                "https://drive.google.com/file/d/1jtFKCZyFQEPhECcBrJOZcgnTlU0V8p-u/view?usp=sharing"
+                "https://drive.google.com/sdsfewtwdsd"
               ]
             },
             {
@@ -243,7 +120,7 @@ This represents form fields details by section like SectionId, SectionName, Ques
               "answerType": "attachment",
               "mandatory": false,
               "answerOptions": [
-                "https://docs.google.com/document/d/1dcQPa962a0eIYq15QqKhNz9udLCRsj1DVAkGIze4cC0/edit?usp=sharing"
+                "https://docs.google.com/document/jytuegwrfwe"
               ]
             }
           ]
