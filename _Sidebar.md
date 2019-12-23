@@ -31,3 +31,5 @@
 + [Business Unit- Update](https://github.com/mynexthire/apigateway-docs/wiki/%5BPOST%5D-Business-Unit:-Update)
 + [Application Form Submissions- Get](https://github.com/mynexthire/apigateway-docs/wiki/%5BGET%5D-Application-Form-Submissions)
 + [Application Documents- Get](https://github.com/mynexthire/apigateway-docs/wiki/%5BGET%5D-Application-Documents)
++ [Application Offered/Hired Metadata List](https://github.com/mynexthire/apigateway-docs/wiki/%5BPOST%5D-Offered-Hired-Applications-Metadata-List)
++ [Application Details](https://github.com/mynexthire/apigateway-docs/wiki/%5BGET%5D-Application-Details-By-Application-Id)
