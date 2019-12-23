@@ -6,7 +6,7 @@ The additional criteria: Applicant needs to be in Offered/Joined stage OR applic
 
 ## URL:
 ```
-/apigateway/application_metadata_list/offered_hired/get
+/apigateway/application_offered_hired_metadata_list/get
 ```
 
 ## Request Payload:
