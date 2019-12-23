@@ -29,5 +29,5 @@
 + [Employee - Separate](https://github.com/mynexthire/apigateway-docs/wiki/%5BPOST%5D-Employee:-Separate)
 + [Business Unit- Create](https://github.com/mynexthire/apigateway-docs/wiki/%5BPOST%5D-Business-Unit:-Create)
 + [Business Unit- Update](https://github.com/mynexthire/apigateway-docs/wiki/%5BPOST%5D-Business-Unit:-Update)
-+ [Application PIF And Form Submissions- Get](https://github.com/mynexthire/apigateway-docs/wiki/%5BGET%5D-Application-PIF-And-Form-Submissions)
++ [Application Form Submissions- Get](https://github.com/mynexthire/apigateway-docs/wiki/%5BGET%5D-Application-Form-Submissions)
 + [Application Documents- Get](https://github.com/mynexthire/apigateway-docs/wiki/%5BGET%5D-Application-Documents)
