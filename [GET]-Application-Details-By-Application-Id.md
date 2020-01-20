@@ -13,7 +13,7 @@ E.g.
 ```json
 {
   "applicantId": 17642,
-  "applicantEmail": "guptman19@yahoo.com",
+  "applicantEmail": "gupta.s19@yahoo.com",
   "applicantCreatedDate": "2019-09-27T15:48:56.988+0000",
   "applicantUpdatedDate": "2019-12-20T12:58:09.813+0000",
   "applicantPIFDetails": {
@@ -201,7 +201,7 @@ E.g.
   "applicantMobile2": "+919632082170",
   "applicantAddress": "A 01 Panchsheel Society Sec 2 Airoli",
   "applicantCurrentLocation": "Navi Mumbai",
-  "applicantCurrentCompany": "TCS",
+  "applicantCurrentCompany": "SAAS, PAAS.",
   "applicantCurrentDesignation": "Technical Lead",
   "applicantDob": "1985-01-01",
   "applicantMaritalStatus": "Married",
@@ -217,7 +217,8 @@ E.g.
       "degree": "B.E. (Electronics and Communications)",
       "universityLocation": "",
       "universityName": "Karnataka University, Dharwad",
-      "educationMode": null
+      "educationMode": null,
+      "level": "-2"
     },
     {
       "id": "0",
@@ -227,7 +228,8 @@ E.g.
       "degree": "Oracle Developer; PL/SQL, Forms; Reports Certificate Course",
       "universityLocation": "",
       "universityName": "SQL Star International Ltd.",
-      "educationMode": null
+      "educationMode": null,
+      "level": "-2"
     }
   ],
   "applicantCVId": 633846,
@@ -257,6 +259,7 @@ E.g.
   "applicationRejectionCode": null,
   "applicationRejectionFromStepId": 0,
   "applicationRejectionReasonCategory": null,
+  "applicationQuesAnsw": null,
   "applicationRelevantExp": 5.5,
   "applicationNoticePeriod": 60,
   "applicationCtcOffered": 4575757,
@@ -264,12 +267,48 @@ E.g.
   "applicationExpectedCtc": 9404444,
   "applicationUUID": "e61229cd-8f53-48e1-b33b-3958159b12a9",
   "applicationCustomOfferFields": {
+    "supernnuation_actual": "0",
     "annual_gross_final": "1499990",
     "variance_for_hsg_subsidy": "7700",
+    "nps_adhoc": "3",
     "conveyance": "1600",
     "hra": "15",
     "skill_tag": "java",
+    "special_allowance_actual": "17887",
+    "medical_allowance": "1250",
+    "vp_plan": "147673",
+    "nps_adhoc_actual": "3577",
+    "variance_v2": "-10",
+    "annual_gross_actual": "1476731",
+    "vp_stretch": "295346",
+    "car_lease_value": "214644",
+    "special_allowance_G8_plus": "15",
+    "basic_percentage": "30",
+    "gratuity_actual": "17171",
+    "adhoc_allowance_actual": "32432",
+    "grade": "8",
+    "company_name": "Majesco Ltd.",
+    "annual_car_value": "0",
+    "annual_gross": "1353672",
+    "monthly_gross_actual": "112806",
+    "pf_actual": "51513",
+    "gratuity": "1.2",
+    "ctc_stretch": "1795348",
+    "title": "Mr",
+    "annual_fix_compensation": "1500002",
+    "adhoc_allowance_final": "32432",
+    "basic_actual": "35773",
+    "sum_of_fix_components": "69100",
+    "lta": "5",
+    "housing_loan_subsidy": "0",
+    "rm_job_title": "Vice President - HR",
+    "lta_actual": "71546",
+    "superannuation": "0",
+    "insurance_premium": "6100",
+    "child_education_allowance": "200",
+    "car_value": "0",
     "annual_gross_interim": "1507720",
+    "release_manager_name": "Ketan Joshi",
     "lunch_allowance_coupons": "2200",
     "ctc_plan": "1647675",
     "variance": "-7720",
@@ -285,6 +324,9 @@ E.g.
   "applicationPreferredLocation": "Pune",
   "applicationScreeningCustomFields": {
     "preferred_location": "a"
-  }
+  },
+  "agencyFee": 10000,
+  "requisitionLocation": "Pune, EON Zone, Wing 4, Cluster A, MIDC",
+  "positionType": "New"
 }
 ```
