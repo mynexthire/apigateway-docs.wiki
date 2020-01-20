@@ -13,7 +13,7 @@ E.g.
 ```json
 {
   "applicantId": 17642,
-  "applicantEmail": "gupta.s19@yahoo.com",
+  "applicantEmail": "gupta.s@yahoo.com",
   "applicantCreatedDate": "2019-09-27T15:48:56.988+0000",
   "applicantUpdatedDate": "2019-12-20T12:58:09.813+0000",
   "applicantPIFDetails": {
@@ -240,7 +240,7 @@ E.g.
   "applicationStatusId": 8,
   "applicationRecruiterEmployeeId": 10580,
   "applicationCreatedDate": "2019-09-27T15:48:57.350+0000",
-  "applicationUpdatedDate": "2019-12-10T08:48:38.708+0000",
+  "applicationUpdatedDate": "2020-01-20T09:11:06.327+0000",
   "applicationStepId": 801,
   "applicationJoiningDate": null,
   "applicationSourcerEmployeeId": 1,
@@ -259,7 +259,7 @@ E.g.
   "applicationRejectionCode": null,
   "applicationRejectionFromStepId": 0,
   "applicationRejectionReasonCategory": null,
-  "applicationQuesAnsw": null,
+  "applicationScreeningQuesAnsw": "{\"Last company name?\":[\"Smaclify\"],\"Current CTC?\":[\"542425\"],\"exp\":[\"752542\"]}",
   "applicationRelevantExp": 5.5,
   "applicationNoticePeriod": 60,
   "applicationCtcOffered": 4575757,
@@ -325,8 +325,8 @@ E.g.
   "applicationScreeningCustomFields": {
     "preferred_location": "a"
   },
-  "agencyFee": 10000,
-  "requisitionLocation": "Pune, EON Zone, Wing 4, Cluster A, MIDC",
+  "agencyFee": 0,
+  "requisitionLocation": "EON Zone, Wing 4, Cluster A, MIDC",
   "positionType": "New"
 }
 ```
