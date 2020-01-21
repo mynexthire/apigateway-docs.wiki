@@ -13,7 +13,7 @@ E.g.
 ```json
 {
     "applicantId": 17642,
-    "applicantEmail": "guptman19@yahoo.com",
+    "applicantEmail": "gupta.sn@yahoo.com",
     "applicantCreatedDate": "2019-09-27T15:48:56.988+0000",
     "applicantUpdatedDate": "2019-12-20T12:58:09.813+0000",
     "applicantPIFDetails": {
