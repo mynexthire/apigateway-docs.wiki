@@ -322,7 +322,7 @@ E.g.
     "child_education_allowance": "200",
     "car_value": "0",
     "annual_gross_interim": "1507720",
-    "release_manager_name": "Ketan Joshi",
+    "release_manager_name": "Ketan",
     "lunch_allowance_coupons": "2200",
     "ctc_plan": "1647675",
     "variance": "-7720",
@@ -342,6 +342,11 @@ E.g.
   "agencyFee": 15000,
   "applicationScreeningComments": "Here are some screening comments",
   "requisitionLocation": "EON Zone, Wing 4, Cluster A, MIDC",
-  "positionType": "New"
+  "positionType": "New",
+  "requisitionCustomFields": {
+    "band": "L5",
+    "backfill_employee_name": "Rajesh",
+    "Internal_Ref_ID": 4526
+  }
 }
 ```
