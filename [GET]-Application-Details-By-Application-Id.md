@@ -301,7 +301,7 @@ E.g.
     "gratuity_actual": "17171",
     "adhoc_allowance_actual": "32432",
     "grade": "8",
-    "company_name": "Majesco Ltd.",
+    "company_name": "Alphabet Inc",
     "annual_car_value": "0",
     "annual_gross": "1353672",
     "monthly_gross_actual": "112806",
