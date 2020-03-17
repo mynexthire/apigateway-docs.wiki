@@ -347,6 +347,7 @@ E.g.
     "band": "L5",
     "backfill_employee_name": "Rajesh",
     "Internal_Ref_ID": 4526
-  }
+  },
+  "employmentType": "permanent"
 }
 ```
