@@ -348,6 +348,8 @@ E.g.
     "backfill_employee_name": "Rajesh",
     "Internal_Ref_ID": "4526"
   },
-  "employmentType": "permanent"
+  "employmentType": "permanent",
+  "buName": "Smaclify Infrastructure",
+  "buHierarchy": "ROOT  / Smaclify Infrastructure"
 }
 ```
