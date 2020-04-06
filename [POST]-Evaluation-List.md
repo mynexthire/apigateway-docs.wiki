@@ -30,6 +30,7 @@ Get evaluations updated between fromDate and toDate
     "type": "interview",
     "statusId": 9003,
     "interviewLocation": "Mumbai",
+    "customFormId": 1,
     "participants": [
       {
         "id": 2661,
@@ -37,7 +38,13 @@ Get evaluations updated between fromDate and toDate
         "participantEmail": "Amol.Babar@mnh.com",
         "recommendation": "Cancelled",
         "createdDate": "2019-08-26T11:12:43.000+0000",
-        "updatedDate": "2019-08-26T11:15:36.000+0000"
+        "updatedDate": "2019-08-26T11:15:36.000+0000",
+        "customFormsResponse": {
+          "1_1_2_question": "Willing to relocate?",
+          "1_1_2_answer": "Yes",
+          "1_2_1_question": "Last Company?",
+          "1_2_1_answer": "MWH"
+        }
       }
     ]
   },
@@ -54,6 +61,7 @@ Get evaluations updated between fromDate and toDate
     "type": "interview",
     "statusId": 9001,
     "interviewLocation": "Pune",
+    "customFormId": 0,
     "participants": [
       {
         "id": 2661,
@@ -61,7 +69,8 @@ Get evaluations updated between fromDate and toDate
         "participantEmail": "Amol.Babar@mnh.com",
         "recommendation": "Pending",
         "createdDate": "2019-08-26T11:12:43.000+0000",
-        "updatedDate": "2019-08-26T11:15:36.000+0000"
+        "updatedDate": "2019-08-26T11:15:36.000+0000",
+        "customFormsResponse": null
       }
     ]
   }
