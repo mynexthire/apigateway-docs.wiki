@@ -12,6 +12,7 @@
 + [Master Data: Business Unit List](https://github.com/mynexthire/apigateway-docs/wiki/%5BGET%5D-Master-Data:-Business-Unit-List)
 + [Master Data: Office Location List](https://github.com/mynexthire/apigateway-docs/wiki/%5BGET%5D-Master-Data:-Office-Location-List)
 + [Master Data: Status List](https://github.com/mynexthire/apigateway-docs/wiki/%5BGET%5D-Master-Data:-Status-List)
++ [Master Data: Custom Form List](https://github.com/mynexthire/apigateway-docs/wiki/%5BGET%5D-Master-Data:-Custom-Form-List)
 + [Requisition List](https://github.com/mynexthire/apigateway-docs/wiki/%5BPOST%5D-Requisition-List)
 + [Position List](https://github.com/mynexthire/apigateway-docs/wiki/%5BPOST%5D-Position-List)
 + [Update Requisition Custom Fields](https://github.com/mynexthire/apigateway-docs/wiki/%5BPOST%5D-Update-Requisition-Custom-Fields)
