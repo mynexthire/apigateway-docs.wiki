@@ -10,7 +10,7 @@ Get Custom Form List
   {
     "id": 1,
     "name": "Telephonic Screening Feedback Form",
-    "instructions": "All fields are mandatory. Also, I have some more thoughts on what the instructions can be.\n- let's say\n- this\n- this too",
+    "instructions": "All fields are mandatory.",
     "privateForm": false,
     "createdDate": "2017-09-07T15:26:24.634+0000",
     "updatedDate": "2019-06-07T07:51:00.705+0000",
