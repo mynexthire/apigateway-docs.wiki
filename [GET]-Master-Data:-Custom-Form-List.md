@@ -19,7 +19,7 @@ Get Custom Form List
       "sections": [
         {
           "id": 1,
-          "name": "Section 1 lskadalskjd",
+          "name": "Section 1",
           "questions": [
             {
               "id": 1,
@@ -54,7 +54,7 @@ Get Custom Form List
         },
         {
           "id": 2,
-          "name": "Section 2 alskjalksjdasd",
+          "name": "Section 2",
           "questions": [
             {
               "id": 1,
@@ -79,7 +79,7 @@ Get Custom Form List
               "mandatory": false,
               "order": 3,
               "answerOptions": [
-                "https://s3-us-west-2.amazonaws.com/smaclifywow.iqa.clientdocs905/generic_store/custom_forms/1_2_3_Book1.xlsx"
+                "https://s3-us-west-2.amazonaws.com/custom_forms/1_2_3_Book1.xlsx"
               ]
             }
           ],
@@ -103,7 +103,7 @@ Get Custom Form List
       "sections": [
         {
           "id": 1,
-          "name": "Section 2",
+          "name": "Section 1",
           "questions": [
             {
               "id": 1,
