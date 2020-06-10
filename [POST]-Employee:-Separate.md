@@ -17,7 +17,7 @@
 ```
 true/false
 ```
-## Fields
+## Fields:
 **unassignCoordinatorRecruiter:** <br> Whether to unassign coordinator/recruiter assignment for requisitions and applications. 
 
 ## Mandatory Fields:
