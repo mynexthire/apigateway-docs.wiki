@@ -20,7 +20,6 @@ Get application state change history where state change date is between fromDate
   {
     "id": 89739,
     "applicationId": 41416,
-    "requisitionId": 732,
     "fromStatus": 11,
     "toStatus": 13,
     "fromStep": 1101,
@@ -32,7 +31,6 @@ Get application state change history where state change date is between fromDate
   {
     "id": 89744,
     "applicationId": 41596,
-    "requisitionId": 732,
     "fromStatus": 60,
     "toStatus": 7,
     "fromStep": 0,
