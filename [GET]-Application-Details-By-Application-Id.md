@@ -76,6 +76,10 @@ E.g.
       "driving_license": {
         "id": "55515141",
         "valid_until": "2020-08-30T00:00:00.000Z"
+      },
+      "aadhaar_card": {
+         "id": "12345678901",
+        "valid_until": "2020-08-30T00:00:00.000Z"
       }
     },
     "education": [
