@@ -50,7 +50,9 @@ Get requisitions updated between fromDate and toDate
     "skillFamily": " Java",
     "jobboardDescription": "<h2> Java Architect JD: </h2>",
     "scratchPad": "Notes about requisition",
-    "requisitionAge": 317
+    "requisitionAge": 317,
+    "noPositionsClosed": 3,
+    "noPositionsTotal": 5
   }
 ]
 ```
