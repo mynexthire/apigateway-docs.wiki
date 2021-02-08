@@ -12,7 +12,8 @@
   "locationRefNo": "IN_HYD_001",
   "joiningDate": "1995-10-29",
   "buRefNo": "BU_IN_PUN_446",
-  "hiringManager": true
+  "hiringManager": true,
+  "updateHiringManager": true
 }
 ```
 
