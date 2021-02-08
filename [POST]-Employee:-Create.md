@@ -13,7 +13,8 @@
   "joiningDate": "1995-10-29",
   "buRefNo": "BU_REF_393",
   "currEmailAddr": "rahul.raut7400@gmail.com",
-  "hiringManager": false
+  "hiringManager": false,
+  "updateHiringManager": false
 }
 ```
 
