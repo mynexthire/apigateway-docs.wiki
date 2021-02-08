@@ -13,7 +13,7 @@
   "joiningDate": "1995-10-29",
   "buRefNo": "BU_IN_PUN_446",
   "hiringManager": true,
-  "updateHiringManager": true
+  "updateHiringManager": false
 }
 ```
 
