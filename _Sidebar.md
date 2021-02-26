@@ -37,3 +37,4 @@
 + [Application Offered/Hired Metadata List](https://github.com/mynexthire/apigateway-docs/wiki/%5BPOST%5D-Offered-Hired-Applications-Metadata-List)
 + [Application Details](https://github.com/mynexthire/apigateway-docs/wiki/%5BGET%5D-Application-Details-By-Application-Id)
 + [Assessment List By Application Id](https://github.com/mynexthire/apigateway-docs/wiki/%5BGET%5D-Assessment-List-By-Application-Id)
++ [Employee Referral Application Create](https://github.com/mynexthire/apigateway-docs/wiki/%5BPOST%5D-Employee-Referral-Application-Create)
