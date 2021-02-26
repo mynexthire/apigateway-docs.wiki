@@ -3,7 +3,7 @@
 * Maximum request payload is capped at 3 MB
 * _resumeFileName_ should not contain more than one period/dot(.)
 * Valid file extensions: doc, docx, rtf, pdf
-* Minimum resume file size: 1 KB
+* Minimum resume file size: 0.5 KB
 * Maximum resume file size: 3 MB
 * _referralType_ Allowed Values: 1(cold), 2(warm), 3(hot)
 
