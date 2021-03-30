@@ -78,7 +78,7 @@ E.g.
         "valid_until": "2020-08-30T00:00:00.000Z"
       },
       "aadhaar_card": {
-         "id": "12345678901",
+        "id": "12345678901",
         "valid_until": "2020-08-30T00:00:00.000Z"
       }
     },
@@ -354,6 +354,16 @@ E.g.
   },
   "employmentType": "permanent",
   "buName": "Smaclify Infrastructure",
-  "buHierarchy": "ROOT  / Smaclify Infrastructure"
+  "buHierarchy": "ROOT  / Smaclify Infrastructure",
+  "buId": 263,
+  "buReference": "263",
+  "requisitionTitle": "Software Engineer",
+  "requisitionReference": "REF_9091",
+  "requisitionId": 732,
+  "requisitionDesignation": "Software Engineer",
+  "hiringManagerEmployeeId": 1,
+  "hiringManagerEmployeeReference": "EMP_REF_1",
+  "hiringManagerName": "MyNextHire System",
+  "hiringManagerEmail": "system@mnh.com"
 }
 ```
