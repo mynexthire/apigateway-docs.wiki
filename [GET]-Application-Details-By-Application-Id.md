@@ -345,7 +345,7 @@ E.g.
   },
   "agencyFee": 15000,
   "applicationScreeningComments": "Here are some screening comments",
-  "requisitionLocation": "EON Zone, Wing 4, Cluster A, MIDC",
+  "requisitionLocation": "Pune",
   "positionType": "New",
   "requisitionCustomFields": {
     "band": "L5",
