@@ -27,5 +27,5 @@ true/false
 
 ## Mandatory Fields:
 ```
-All Fields Are Mandatory Except buRefNo
+All Fields Are Mandatory Except buRefNo and customFields
 ```
