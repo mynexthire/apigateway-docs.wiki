@@ -13,7 +13,10 @@
   "joiningDate": "1995-10-29",
   "buRefNo": "BU_IN_PUN_446",
   "hiringManager": true,
-  "updateHiringManager": false
+  "updateHiringManager": false,
+  "customFields": {
+    "skillFamily": "Cloud, AWS"
+  }
 }
 ```
 
