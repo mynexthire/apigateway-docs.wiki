@@ -14,7 +14,10 @@
   "buRefNo": "BU_REF_393",
   "currEmailAddr": "rahul.raut7400@gmail.com",
   "hiringManager": false,
-  "updateHiringManager": false
+  "updateHiringManager": false,
+  "customFields": {
+    "designation" : "Cloud Architect"
+  }
 }
 ```
 
@@ -25,5 +28,5 @@
 
 ## Mandatory Fields:
 ```
-All Fields Are Mandatory
+All fields are mandatory except customFields
 ```
