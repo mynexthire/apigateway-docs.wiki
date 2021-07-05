@@ -364,6 +364,8 @@ E.g.
   "hiringManagerEmployeeId": 1,
   "hiringManagerEmployeeReference": "EMP_REF_1",
   "hiringManagerName": "MyNextHire System",
-  "hiringManagerEmail": "system@mnh.com"
+  "hiringManagerEmail": "system@mnh.com",
+  "referralStatus" : 1,
+  "offerApprovedByName" : "John"
 }
 ```
