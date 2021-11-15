@@ -10,6 +10,7 @@
 + [Application State Change History List](https://github.com/mynexthire/apigateway-docs/wiki/%5BPOST%5D-Application-State-Change-History-List)
 + [Evaluation List](https://github.com/mynexthire/apigateway-docs/wiki/%5BPOST%5D-Evaluation-List)
 + [Applicant Resume In PDF Format](https://github.com/mynexthire/apigateway-docs/wiki/%5BGET%5D-Applicant-Resume-In-PDF-Format)
++ [Applicant Profile Photo In PNG Format](https://github.com/mynexthire/apigateway-docs/wiki/%5BGET%5D-Applicant-Profile-Photo(png)-In-Base64-Encoded-Format)
 + [Master Data: Business Unit List](https://github.com/mynexthire/apigateway-docs/wiki/%5BGET%5D-Master-Data:-Business-Unit-List)
 + [Master Data: Office Location List](https://github.com/mynexthire/apigateway-docs/wiki/%5BGET%5D-Master-Data:-Office-Location-List)
 + [Master Data: Status List](https://github.com/mynexthire/apigateway-docs/wiki/%5BGET%5D-Master-Data:-Status-List)
