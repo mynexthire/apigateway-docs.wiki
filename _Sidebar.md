@@ -40,3 +40,4 @@
 + [Assessment List By Application Id](https://github.com/mynexthire/apigateway-docs/wiki/%5BGET%5D-Assessment-List-By-Application-Id)
 + [Employee Referral Application Create](https://github.com/mynexthire/apigateway-docs/wiki/%5BPOST%5D-Employee-Referral-Application-Create)
 + [Integrations](https://github.com/mynexthire/apigateway-docs/wiki/%5BPOST%5D-Integrations)
++ [Application- Move To Joined Stage](https://github.com/mynexthire/apigateway-docs/wiki/%5BPOST%5D-Application:-Move-To-Joined-Stage)
