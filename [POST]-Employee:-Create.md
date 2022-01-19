@@ -17,7 +17,8 @@
   "updateHiringManager": false,
   "customFields": {
     "designation" : "Cloud Architect"
-  }
+  },
+  "applicationId": 57255
 }
 ```
 
@@ -28,5 +29,5 @@
 
 ## Mandatory Fields:
 ```
-All fields are mandatory except customFields
+All fields are mandatory except customFields, applicationId
 ```
