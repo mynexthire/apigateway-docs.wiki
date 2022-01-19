@@ -16,7 +16,8 @@
   "updateHiringManager": false,
   "customFields": {
     "skillFamily": "Cloud, AWS"
-  }
+  },
+  "applicationId": 57255
 }
 ```
 
@@ -27,5 +28,5 @@ true/false
 
 ## Mandatory Fields:
 ```
-All Fields Are Mandatory Except buRefNo and customFields
+All Fields Are Mandatory Except buRefNo and customFields, applicationId
 ```
